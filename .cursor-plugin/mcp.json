@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rielx": {
+      "type": "http",
+      "url": "https://rielx.ai/mcp"
+    }
+  }
+}

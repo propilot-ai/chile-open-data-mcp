@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.rielx/rielx",
+  "title": "Rielx — Chile & LatAm Public Data",
+  "version": "1.0.1",
+  "description": "Verified public data for Chile & 6 LatAm countries (companies, fuels, wages, health, macro).",
+  "websiteUrl": "https://rielx.ai/devs",
+  "icons": [
+    {
+      "src": "https://rielx.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/rielx-ai/chile-open-data-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rielx.ai/mcp"
+    }
+  ]
+}

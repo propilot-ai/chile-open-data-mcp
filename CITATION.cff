@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Rielx MCP or its public Chile & LatAm benchmark datasets, please cite using these metadata."
+type: software
+title: "Rielx — Chile & LatAm Open Data MCP"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+url: "https://rielx.ai/devs"
+repository-code: "https://github.com/rielx-ai/chile-open-data-mcp"
+authors:
+  - name: "Rielx"
+    website: "https://rielx.ai"
+    email: "ops@rielx.ai"
+keywords:
+  - model-context-protocol
+  - mcp
+  - chile
+  - latin-america
+  - open-data
+  - public-data

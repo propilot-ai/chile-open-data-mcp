@@ -1,0 +1,24 @@
+{
+  "name": "rielx",
+  "displayName": "Rielx — Chile & LatAm Verified Public Data",
+  "version": "1.0.0",
+  "description": "Login-free Streamable HTTP MCP server and portable agent skill for verified public data across Chile and 6 Latin American countries (3.4M companies, fuel prices, career salaries, healthcare copays, financial comparators, public procurement, and macro series).",
+  "author": {
+    "name": "Rielx",
+    "url": "https://rielx.ai"
+  },
+  "homepage": "https://rielx.ai/devs",
+  "repository": "https://github.com/rielx-ai/chile-open-data-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "chile",
+    "latam",
+    "open-data",
+    "finance",
+    "companies",
+    "public-data",
+    "macroeconomics"
+  ],
+  "mcp": "./mcp.json"
+}

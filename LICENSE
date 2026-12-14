@@ -1,0 +1,42 @@
+Scoped Licensing — Rielx Code (MIT), Rielx Docs (CC-BY-4.0) & Upstream Public Records
+
+========================================================================
+PART 1: MIT License (applies STRICTLY to Rielx's own code, scripts,
+manifests, and skill definitions in examples/, .cursor-plugin/, skills/,
+server.json)
+========================================================================
+Copyright (c) 2026 Rielx (https://rielx.ai)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+PART 2: Rielx Documentation & Compilation Structure (CC-BY-4.0)
+========================================================================
+Rielx's original documentation, schemas, and compilation structure are licensed
+under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) ONLY to the
+extent compatible with upstream public-agency terms.
+
+========================================================================
+PART 3: Upstream Third-Party Public Records in data/ (NO Relicensing)
+========================================================================
+Sample numerical records in `data/sample_benchmark.json` originate from official
+Chilean and Latin American public agencies (CNE, MINEDUC MiFuturo, FONASA Chile
+where `license_spdx: null`, and LatAm Central Banks) and remain governed by each
+issuing agency's own terms. No blanket CC-BY-4.0 relicensing is claimed over
+third-party public records (subject to founders D12 review prior to publication).
