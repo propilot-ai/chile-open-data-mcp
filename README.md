@@ -1,9 +1,9 @@
-# Chile & LatAm Open Data MCP (`rielx-ai/chile-open-data-mcp`)
+# Chile & LatAm Open Data MCP (`propilot-ai/chile-open-data-mcp`)
 
-> **Live Streamable HTTP MCP Server:** `https://rielx.ai/mcp` (5 meta-tools · 445 tokens · **no login required**, up to 1,000 free requests/day)  
-> **Human Web Search & Docs:** [rielx.ai](https://rielx.ai) · [rielx.ai/devs](https://rielx.ai/devs) · [OpenAPI 3.1](https://rielx.ai/openapi.json)
+> **Live Streamable HTTP MCP Server:** `https://propilot.ai/mcp` (5 meta-tools · 445 tokens · **no login required**, up to 1,000 free requests/day)  
+> **Human Web Search & Docs:** [propilot.ai](https://propilot.ai) · [propilot.ai/devs](https://propilot.ai/devs) · [OpenAPI 3.1](https://propilot.ai/openapi.json)
 
-Official open-source documentation, portable agent skill (`skills/rielx/SKILL.md`), Official MCP Registry manifest (`server.json`), Cursor plugin manifest (`.cursor-plugin/`), runnable Python/Node examples, and verified public data benchmark samples for **[Rielx](https://rielx.ai)**.
+Official open-source documentation, portable agent skill (`skills/rielx/SKILL.md`), Official MCP Registry manifest (`server.json`), Cursor plugin manifest (`.cursor-plugin/`), runnable Python/Node examples, and verified public data benchmark samples for **[Propilot](https://propilot.ai)**.
 
 ## What Data Is Accessible (Verified Primary Sources)
 
@@ -18,12 +18,12 @@ Every API and MCP response returns raw structured records with official publishe
 
 ### Claude Code
 ```bash
-claude mcp add --transport http rielx https://rielx.ai/mcp
+claude mcp add --transport http rielx https://propilot.ai/mcp
 ```
 
 ### Codex CLI
 ```bash
-codex mcp add rielx --url https://rielx.ai/mcp
+codex mcp add rielx --url https://propilot.ai/mcp
 ```
 
 ### Cursor / Windsurf / Cline (`mcp.json`)
@@ -32,7 +32,7 @@ codex mcp add rielx --url https://rielx.ai/mcp
   "mcpServers": {
     "rielx": {
       "type": "http",
-      "url": "https://rielx.ai/mcp"
+      "url": "https://propilot.ai/mcp"
     }
   }
 }
@@ -44,7 +44,7 @@ codex mcp add rielx --url https://rielx.ai/mcp
   "mcpServers": {
     "rielx": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://rielx.ai/mcp", "--transport", "http-only"]
+      "args": ["-y", "mcp-remote", "https://propilot.ai/mcp", "--transport", "http-only"]
     }
   }
 }
@@ -52,7 +52,7 @@ codex mcp add rielx --url https://rielx.ai/mcp
 
 ### Portable Agent Skill (`skills.sh` / OpenClaw / ClawHub)
 ```bash
-npx skills add rielx-ai/chile-open-data-mcp --skill rielx
+npx skills add propilot-ai/chile-open-data-mcp --skill rielx
 ```
 
 See [`llms-install.md`](llms-install.md) for autonomous agent installation instructions.
@@ -79,8 +79,8 @@ node examples/mcp_client_example.mjs
 
 ## Licensing Scope & Source Provenance Matrix
 
-- **Rielx original code, examples, manifests, and skill files (`examples/`, `server.json`, `.cursor-plugin/`, `skills/`):** **MIT License** (see `LICENSE`).
-- **Rielx documentation and compilation structure (`README.md`, `llms-install.md`, schema metadata):** **CC-BY-4.0** only where compatible with upstream public-agency terms.
+- **Propilot original code, examples, manifests, and skill files (`examples/`, `server.json`, `.cursor-plugin/`, `skills/`):** **MIT License** (see `LICENSE`).
+- **Propilot documentation and compilation structure (`README.md`, `llms-install.md`, schema metadata):** **CC-BY-4.0** only where compatible with upstream public-agency terms.
 - **Upstream public records in `data/sample_benchmark.json`:** Remain governed by each issuing public agency's original terms (no blanket CC-BY-4.0 relicensing claimed over third-party records; founders D12 review applies prior to public release):
 
 | `source_id` | Primary Agency | Version | Source URL | Upstream License / Status |
@@ -88,6 +88,6 @@ node examples/mcp_client_example.mjs
 | `cl_cne_fuels` | CNE — Bencina en Línea | `cl_cne_fuels@2026-12-12` | https://bencinaenlinea.cl/ | Datos públicos sin SPDX explícito en API |
 | `cl_mineduc_mifuturo` | MINEDUC — MiFuturo.cl | `cl_mineduc_mifuturo@2026-12-12` | https://www.mifuturo.cl/ | Datos públicos sin SPDX explícito en API; CLP y UF separados |
 | `cl_fonasa_bonos_pad` | FONASA Chile | `cl_salud_pad_clinicas@2026-12` | https://www.fonasa.gob.cl/bonos-pad/ | `license_spdx: null` — sin SPDX explícito |
-| `latam_central_banks` | BCCh, Banxico/DOF, SuperFinanciera CO, BCB, BCRP, BCRA | `2026-12-10..2026-12-12` | https://rielx.ai/devs | Series oficiales bajo términos de cada banco central |
+| `latam_central_banks` | BCCh, Banxico/DOF, SuperFinanciera CO, BCB, BCRP, BCRA | `2026-12-10..2026-12-12` | https://propilot.ai/devs | Series oficiales bajo términos de cada banco central |
 
 - **Academic citation:** See [`CITATION.cff`](CITATION.cff).

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Quickstart: Query live verified public data from Rielx REST API (no API key required)."""
+"""Quickstart: Query live verified public data from Propilot REST API (no API key required)."""
 
 import json
 import time
 import urllib.parse
 import urllib.request
 
-BASE = "https://rielx.ai"
+BASE = "https://propilot.ai"
 
 
 def get_json(path: str, params: dict | None = None, retries: int = 3) -> dict:

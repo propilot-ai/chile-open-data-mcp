@@ -1,7 +1,7 @@
 {
   "generated_at_utc": "2026-12-13T18:29:45Z",
-  "canonical_url": "https://rielx.ai/devs",
-  "mcp_endpoint": "https://rielx.ai/mcp",
+  "canonical_url": "https://propilot.ai/devs",
+  "mcp_endpoint": "https://propilot.ai/mcp",
   "licensing_scope": {
     "rielx_documentation_and_compilation_structure": "CC-BY-4.0 (only where compatible with upstream agency terms)",
     "upstream_public_records": "Third-party Chilean public-agency data retain their original publisher terms (no blanket CC-BY-4.0 relicensing claimed over upstream agency records; see source_license_matrix)"
@@ -21,7 +21,7 @@
       "dataset_version": "cl_mineduc_mifuturo@2026-12-12",
       "terms_or_source_url": "https://www.mifuturo.cl/",
       "upstream_license_status": "Datos públicos oficiales MINEDUC sin código SPDX explícito en la respuesta API; aranceles separados por moneda oficial (CLP vs UF)",
-      "founder_review_flag_d12": "Revisar términos de redistribución de tablas MiFuturo antes de publicar fuera de rielx.ai; citar MINEDUC"
+      "founder_review_flag_d12": "Revisar términos de redistribución de tablas MiFuturo antes de publicar fuera de propilot.ai; citar MINEDUC"
     },
     {
       "source_id": "cl_fonasa_bonos_pad",
@@ -35,7 +35,7 @@
       "source_id": "latam_central_banks",
       "publisher": "BCCh (CL), Banxico/DOF (MX), SuperFinanciera/datos.gov.co (CO), BCB SGS (BR), BCRP (PE), BCRA (AR)",
       "dataset_version": "2026-12-10..2026-12-12",
-      "terms_or_source_url": "https://rielx.ai/devs",
+      "terms_or_source_url": "https://propilot.ai/devs",
       "upstream_license_status": "Series macroeconómicas públicas de bancos centrales y portales oficiales; cada institución conserva sus términos de atribución",
       "founder_review_flag_d12": "Conservar atribución por banco central emisor y fecha de corte individual"
     }

@@ -1,14 +1,14 @@
 ---
 name: rielx
-description: Consulta, cruza y compara datos públicos verificados de Chile y Latinoamérica (CL, MX, CO, BR, PE, AR) vía Rielx MCP y REST. Úsala para empresas 360° y cumplimiento, comparadores financieros y de seguros abiertos en Chile (tarjetas, hipotecarios, consumo, DAP y SOAP/auto/viaje independientes), precios ODEPA y bencina CNE, empleos, Chile Hoy v2 con pruebas SHA-256, Compra Ágil, propiedades, autos, salud e inversiones.
+description: Consulta, cruza y compara datos públicos verificados de Chile y Latinoamérica (CL, MX, CO, BR, PE, AR) vía Propilot MCP y REST. Úsala para empresas 360° y cumplimiento, comparadores financieros y de seguros abiertos en Chile (tarjetas, hipotecarios, consumo, DAP y SOAP/auto/viaje independientes), precios ODEPA y bencina CNE, empleos, Chile Hoy v2 con pruebas SHA-256, Compra Ágil, propiedades, autos, salud e inversiones.
 ---
 
-# Rielx · Skill Oficial v2.0
+# Propilot · Skill Oficial v2.0
 
-Conecta por **Streamable HTTP MCP** en `https://rielx.ai/mcp` (sin registro para lectura; OAuth 2.1 + Google para mayor cuota) o por REST en `https://rielx.ai`. Todas las páginas clave también aceptan `Accept: text/markdown` o sufijo `.md`.
+Conecta por **Streamable HTTP MCP** en `https://propilot.ai/mcp` (sin registro para lectura; OAuth 2.1 + Google para mayor cuota) o por REST en `https://propilot.ai`. Todas las páginas clave también aceptan `Accept: text/markdown` o sufijo `.md`.
 
-- **Cuotas y planes (`/pricing`):** acceso anónimo de hasta **`1.000` solicitudes/día** (`60`/min, `10.000`/mes) sin registro; cuenta gratis con Google hasta **`5.000` solicitudes/día** (`120`/min, `50.000`/mes) + `5` consultas IA/día y `30` créditos de prueba; planes Pro, Business, Enterprise (exportación Parquet) y packs prepagos de consumo en `https://rielx.ai/pricing`.
-- **Galería de casos (`/ejemplos`):** `20` casos interactivos con datos en vivo en 8 temas (`Bolsillo`, `Empleo`, `Salud`, `Educación`, `Empresas`, `Compras Públicas`, `Importaciones` y `LatAm/IA`) en `https://rielx.ai/ejemplos`.
+- **Cuotas y planes (`/pricing`):** acceso anónimo de hasta **`1.000` solicitudes/día** (`60`/min, `10.000`/mes) sin registro; cuenta gratis con Google hasta **`5.000` solicitudes/día** (`120`/min, `50.000`/mes) + `5` consultas IA/día y `30` créditos de prueba; planes Pro, Business, Enterprise (exportación Parquet) y packs prepagos de consumo en `https://propilot.ai/pricing`.
+- **Galería de casos (`/ejemplos`):** `20` casos interactivos con datos en vivo en 8 temas (`Bolsillo`, `Empleo`, `Salud`, `Educación`, `Empresas`, `Compras Públicas`, `Importaciones` y `LatAm/IA`) en `https://propilot.ai/ejemplos`.
 - **Descubrimiento en vivo:** verifica siempre las capacidades activas de la edición consultada en `/.well-known/ai-catalog.json`, `/.well-known/agent-card.json` o `/openapi.json`, y usa `catalog_search` antes de asumir un nombre de herramienta.
 
 ---
@@ -103,11 +103,11 @@ Cuando necesites un enlace verificable o contexto compacto en Markdown, añade `
 
 ## 6. Prompts probados para Claude, Codex, ChatGPT y ClawHub
 
-1. **Tarjetas de crédito sin letra chica:** «Usa `compare_credit_cards_cl` en Rielx para una renta líquida de $1.800.000, gasto mensual de $300.000 en supermercado, $100.000 en bencina y $95.000 internacional. Compara beneficio neto anual descontando mantención y comisión internacional, e incluye la fuente y fecha de corte.»
+1. **Tarjetas de crédito sin letra chica:** «Usa `compare_credit_cards_cl` en Propilot para una renta líquida de $1.800.000, gasto mensual de $300.000 en supermercado, $100.000 en bencina y $95.000 internacional. Compara beneficio neto anual descontando mantención y comisión internacional, e incluye la fuente y fecha de corte.»
 2. **Hipotecario real + gastos ocultos:** «Simula con `compare_mortgages_cl` un departamento de 4.000 UF con 20% de pie a 20 años (DFL-2). Muestra dividendo mensual, CAE, CTC, seguros y gastos operacionales por institución, distinguiendo CMF de benchmarks BCCh.»
-3. **Due diligence empresarial 360°:** «Usa Rielx para investigar el RUT empresarial `76691442-K`: trae su ficha `company_360`, estructura societaria (`company_graph`), sellos de cumplimiento DT/Superir/CMF y vacantes abiertas (`search_jobs`). Separa fuentes completas de parciales y cita cada fecha de corte.»
-4. **Ahorro en bencina, alimentos y SOAP:** «Con Rielx busca la gasolina 93 más barata en Ñuñoa (`search_fuels`), compara precios de tomate en supermercado vs feria libre (`search_food_prices`) y revisa los precios más bajos de SOAP para automóvil (`compare_insurance_open_cl`).»
-5. **Pulso económico con prueba verificable:** «Consulta `get_chile_hoy_v2` en Rielx y resume el nowcast de IMACEC vs consenso EEE, el IPC del mes y el termómetro FCI-Restricción (sin mezclarlo con flujo AFP ni convertirlo en probabilidad de recesión). Verifica el recibo `SHA-256` con `verify_forecast_receipt`.»
+3. **Due diligence empresarial 360°:** «Usa Propilot para investigar el RUT empresarial `76691442-K`: trae su ficha `company_360`, estructura societaria (`company_graph`), sellos de cumplimiento DT/Superir/CMF y vacantes abiertas (`search_jobs`). Separa fuentes completas de parciales y cita cada fecha de corte.»
+4. **Ahorro en bencina, alimentos y SOAP:** «Con Propilot busca la gasolina 93 más barata en Ñuñoa (`search_fuels`), compara precios de tomate en supermercado vs feria libre (`search_food_prices`) y revisa los precios más bajos de SOAP para automóvil (`compare_insurance_open_cl`).»
+5. **Pulso económico con prueba verificable:** «Consulta `get_chile_hoy_v2` en Propilot y resume el nowcast de IMACEC vs consenso EEE, el IPC del mes y el termómetro FCI-Restricción (sin mezclarlo con flujo AFP ni convertirlo en probabilidad de recesión). Verifica el recibo `SHA-256` con `verify_forecast_receipt`.»
 6. **Oportunidad B2B en Compra Ágil y LatAm:** «Usa `search_compra_agil` para detectar procesos con margen estimado > 10% y precios históricos UNSPSC, y compara los últimos 12 meses de inflación, tasas y tipo de cambio en CL, MX, CO, BR, PE y AR con `latam_compare`.»
 
 ---
@@ -116,7 +116,7 @@ Cuando necesites un enlace verificable o contexto compacto en Markdown, añade `
 
 - **Cita siempre fuente, período y unidad:** cita el publicador y su enlace desde `provenance`. Asocia las filas por `source_id`. Indica `dataset_version`, período del dato y unidad. Distingue la fecha de descarga `retrieved_at` de la fecha civil del registro.
 - **Paginación, nulos y cobertura:** consulta `/api/periods` para elegir períodos. Cuando haya `next_cursor`, conserva los filtros y pásalo en `cursor`. Revisa `meta.coverage`, `meta.disclaimers` y `unit_notes` antes de sumar o comparar. Conserva los valores nulos (`null` ≠ `0`) y explica los cortes parciales.
-- **Privacidad de personas naturales:** Rielx está diseñado para datos públicos de empresas, comunas, mercados, finanzas e indicadores oficiales; no consultes ni cruces RUTs de personas naturales (`< 50.000.000`).
+- **Privacidad de personas naturales:** Propilot está diseñado para datos públicos de empresas, comunas, mercados, finanzas e indicadores oficiales; no consultes ni cruces RUTs de personas naturales (`< 50.000.000`).
 - **No mezcles métricas incompatibles:**
   - En los comparadores financieros (`compare_*_cl`), distingue siempre `fuente_primaria` (tarifarios, CMF, SERNAC) de `benchmark_secundario` (tasas BCCh); en `compare_insurance_open_cl` para `auto`, reporta reclamos y días de taller CMF/SERNAC sin inventar cotizaciones individuales; en `viaje`, revisa primero asistencias ya incluidas en tarjetas y pólizas POL/CAD CMF.
   - En `search_jobs`, mantén separados los 4 paneles salariales (Estado CLP bruto, Tech USD, Privado tramos y Privado plazas/aviso).

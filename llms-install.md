@@ -1,14 +1,14 @@
-# Installing Rielx MCP Server (Agent Setup Guide)
+# Installing Propilot MCP Server (Agent Setup Guide)
 
-This guide is designed for AI coding agents (Cline, Claude Code, Codex CLI, Cursor, Windsurf, OpenClaw) to configure the Rielx remote MCP server automatically with zero API keys or environment variables required.
+This guide is designed for AI coding agents (Cline, Claude Code, Codex CLI, Cursor, Windsurf, OpenClaw) to configure the Propilot remote MCP server automatically with zero API keys or environment variables required.
 
 ## Connection Details
 
 - **Transport:** Streamable HTTP (`remote`)
-- **Endpoint URL:** `https://rielx.ai/mcp`
+- **Endpoint URL:** `https://propilot.ai/mcp`
 - **Authentication:** None required for public reads (up to 1,000 requests/day anonymous, `max_credits: 0`; optional OAuth 2.1 for 5,000 requests/day).
-- **Discovery card:** `https://rielx.ai/.well-known/mcp/server-card.json`
-- **Human docs:** `https://rielx.ai/devs`
+- **Discovery card:** `https://propilot.ai/.well-known/mcp/server-card.json`
+- **Human docs:** `https://propilot.ai/devs`
 
 ## Configuration JSON (Streamable HTTP native clients)
 
@@ -19,7 +19,7 @@ Add to your MCP settings (`mcp.json`, Cline MCP settings, or Cursor):
   "mcpServers": {
     "rielx": {
       "type": "http",
-      "url": "https://rielx.ai/mcp"
+      "url": "https://propilot.ai/mcp"
     }
   }
 }
@@ -32,7 +32,7 @@ Add to your MCP settings (`mcp.json`, Cline MCP settings, or Cursor):
   "mcpServers": {
     "rielx": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://rielx.ai/mcp", "--transport", "http-only"]
+      "args": ["-y", "mcp-remote", "https://propilot.ai/mcp", "--transport", "http-only"]
     }
   }
 }

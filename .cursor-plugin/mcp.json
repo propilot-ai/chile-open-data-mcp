@@ -2,7 +2,7 @@
   "mcpServers": {
     "rielx": {
       "type": "http",
-      "url": "https://rielx.ai/mcp"
+      "url": "https://propilot.ai/mcp"
     }
   }
 }
